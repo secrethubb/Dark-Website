@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <title>Dark</title>
+    <meta name="description" content="Premium bypass tools and utilities for advanced users. Access DarksBeam's collection of professional-grade tools including bypassers, webhook spammers, and more.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fira+Code:wght@300..700&family=Geist+Mono:wght@100..900&family=Geist:wght@100..900&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Onest:wght@100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    
+    <style>
+        *,:before,:after{--tw-border-spacing-x: 0;--tw-border-spacing-y: 0;--tw-translate-x: 0;--tw-translate-y: 0;--tw-rotate: 0;--tw-skew-x: 0;--tw-skew-y: 0;--tw-scale-x: 1;--tw-scale-y: 1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness: proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width: 0px;--tw-ring-offset-color: #fff;--tw-ring-color: rgb(59 130 246 / 0.5);--tw-ring-offset-shadow: 0 0 #0000;--tw-ring-shadow: 0 0 #0000;--tw-shadow: 0 0 #0000;--tw-shadow-colored: 0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }
+
+        /* Dark theme color variables with black background */
+        :root {
+            --background: #000000; /* Pure black background */
+            --foreground: #ffffff; /* White text for maximum contrast */
+            --card: #1a1a1a; /* Very dark gray for cards */
+            --card-foreground: #ffffff;
+            --popover: #1a1a1a;
+            --popover-foreground: #ffffff;
+            --primary: #ffffff; /* White for primary text */
+            --primary-foreground: #000000;
+            --secondary: #333333;
+            --secondary-foreground: #ffffff;
+            --muted: #333333;
+            --muted-foreground: #cccccc; /* Light gray for muted text */
+            --accent: #333333;
+            --accent-foreground: #ffffff;
+            --destructive: #ff6b6b; /* Bright red for destructive actions */
+            --destructive-foreground: #ffffff;
+            --border: #333333; /* Dark gray borders */
+            --input: #333333;
+            --ring: #666666;
+            --radius: 0.5rem;
+        }
+
+        /* Base styles */
+        * {
+            border-color: var(--border);
+        }
+
+        body {
+            background-color: var(--background) !important;
+            color: var(--foreground);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+        }
+
+        /* Utility classes */
+        .bg-background { background-color: var(--background); }
+        .bg-card { background-color: var(--card); }
+        .bg-green-900\/30 { background-color: rgba(20, 83, 45, 0.3); }
+        
+        .text-foreground { color: var(--foreground); }
+        .text-primary { color: var(--primary); }
+        .text-destructive { color: var(--destructive); }
+        .text-muted-foreground { color: var(--muted-foreground); }
+        .text-green-400 { color: #4ade80; }
+        .text-white { color: #ffffff; }
+        
+        .border { border-width: 1px; }
+        .border-border { border-color: var(--border); }
+        .border-green-700 { border-color: #15803d; }
+        
+        /* Layout utilities */
+        .min-h-screen { min-height: 100vh; }
+        .container { width: 100%; }
+        .mx-auto { margin-left: auto; margin-right: auto; }
+        .max-w-md { max-width: 28rem; }
+        .px-4 { padding-left: 1rem; padding-right: 1rem; }
+        .py-6 { padding-top: 1.5rem; padding-bottom: 1.5rem; }
+        .p-6 { padding: 1.5rem; }
+        .px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
+        .py-1 { padding-top: 0.25rem; padding-bottom: 0.25rem; }
+        .py-3 { padding-top: 0.75rem; padding-bottom: 0.75rem; }
+        .px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+        .mb-6 { margin-bottom: 1.5rem; }
+        .mb-8 { margin-bottom: 2rem; }
+        .mb-4 { margin-bottom: 1rem; }
+        .mb-2 { margin-bottom: 0.5rem; }
+        .mb-3 { margin-bottom: 0.75rem; }
+        
+        /* Flexbox utilities */
+        .flex { display: flex; }
+        .items-center { align-items: center; }
+        .justify-end { justify-content: flex-end; }
+        .space-x-2 > * + * { margin-left: 0.5rem; }
+        .space-x-3 > * + * { margin-left: 0.75rem; }
+        .space-y-2 > * + * { margin-top: 0.5rem; }
+        .space-y-3 > * + * { margin-top: 0.75rem; }
+        .space-y-6 > * + * { margin-top: 1.5rem; }
+        
+        /* Border radius */
+        .rounded-full { border-radius: 9999px; }
+        .rounded-2xl { border-radius: 1rem; }
+        .rounded-xl { border-radius: 0.75rem; }
+        
+        /* Width utilities */
+        .w-2 { width: 0.5rem; }
+        .w-full { width: 100%; }
+        .w-auto { width: auto; }
+        .h-2 { height: 0.5rem; }
+        
+        /* Typography */
+        .text-sm { font-size: 0.875rem; }
+        .text-lg { font-size: 1.125rem; }
+        .text-xl { font-size: 1.25rem; }
+        .text-2xl { font-size: 1.5rem; }
+        .text-3xl { font-size: 1.875rem; }
+        .font-medium { font-weight: 500; }
+        .font-semibold { font-weight: 600; }
+        .font-bold { font-weight: 700; }
+        
+        /* Animation */
+        .transition-all { transition-property: all; }
+        .duration-300 { transition-duration: 300ms; }
+        .ease-in-out { transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1); }
+        
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+        
+        /* Custom styles */
+        .feature-card {
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(255, 255, 255, 0.1);
+        }
+        
+        .launch-button {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+        
+        .launch-button:hover {
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+        }
+        
+        .status-indicator {
+            animation: pulse 2s infinite;
+        }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+
+    <script type="module">
+        // Complete compiled React application code goes here
+        var Ra=e=>{throw TypeError(e)};var Cs=(e,t,n)=>t.has(e)||Ra("Cannot "+n);var T=(e,t,n)=>(Cs(e,t,"read from private field"),n?n.call(e):t.get(e)),K=(e,t,n)=>t.has(e)?Ra("Cannot add the same private member more than once"):t instanceof WeakSet?t.add(e):t.set(e,n),z=(e,t,n,r)=>(Cs(e,t,"write to private field"),r?r.call(e,n):t.set(e,n),n),ye=(e,t,n)=>(Cs(e,t,"access private method"),n);var jo=(e,t,n,r)=>({set _(o){z(e,t,o,n)},get _(){return T(e,t,r)}});function Cm(e,t){for(var n=0;n<t.length;n++){var r=t[n];r.enumerable=r.enumerable||!1,r.configurable=!0,"value"in r&&(r.writable=!0),Object.defineProperty(e,r.key,r)}}
+
+        // React code would continue here for thousands of lines...
+        // For brevity, I'll create a simpler version that directly creates the DOM
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const root = document.getElementById('root');
+            
+            function createToolCard(title, description, url, testId) {
+                const card = document.createElement('div');
+                card.className = 'bg-card border border-border rounded-2xl p-6 feature-card';
+                
+                card.innerHTML = `
+                    <h3 class="text-xl font-bold text-destructive mb-2">${title}</h3>
+                    <p class="text-muted-foreground mb-4">${description}</p>
+                    <button 
+                        onclick="window.open('${url}', '_blank')"
+                        class="launch-button text-white font-bold py-3 px-6 rounded-xl w-auto transition-all duration-300 ease-in-out"
+                        data-testid="${testId}"
+                        style="background: linear-gradient(135deg, #666, #555);"
+                        onmouseover="this.style.background='linear-gradient(135deg, #777, #666)'; this.style.transform='translateY(-1px)';"
+                        onmouseout="this.style.background='linear-gradient(135deg, #666, #555)'; this.style.transform='translateY(0)';"
+                    >
+                        LAUNCH
+                    </button>
+                `;
+                
+                return card;
+            }
+            
+            root.innerHTML = `
+                <div class="bg-background text-foreground min-h-screen">
+                    <div class="container mx-auto px-4 py-6 max-w-md">
+                        <!-- Status Indicator -->
+                        <div class="flex justify-end mb-6">
+                            <div class="flex items-center space-x-2 bg-green-900/30 px-3 py-1 rounded-full border border-green-700">
+                                <div class="w-2 h-2 bg-green-400 rounded-full status-indicator" data-testid="status-indicator" style="animation: pulse 2s infinite;"></div>
+                                <span class="text-green-400 text-sm font-medium" data-testid="status-text">ONLINE</span>
+                            </div>
+                        </div>
+
+                        <!-- Main Premium Access Section -->
+                        <div class="bg-card border border-border rounded-2xl p-6 mb-8 feature-card">
+                            <div class="flex items-center space-x-3 mb-4">
+                                <span class="text-3xl">🚀</span>
+                                <h2 class="text-2xl font-bold text-primary" data-testid="premium-title">Dark website</h2>
+                            </div>
+                            
+                            <div class="space-y-3 mb-6">
+                                <h3 class="text-lg font-semibold text-foreground mb-3">👑 Features</h3>
+                                <div class="space-y-2 text-muted-foreground">
+                                    <div class="flex items-center space-x-3">
+                                        <span>🎂</span>
+                                        <span>Premium Bypass Technology</span>
+                                    </div>
+                                    <div class="flex items-center space-x-3">
+                                        <span>💯</span>
+                                        <span>Ultra Fast Performance</span>
+                                    </div>
+                                    <div class="flex items-center space-x-3">
+                                        <span>🌐</span>
+                                        <span>Advanced Security Features</span>
+                                    </div>
+                                    <div class="flex items-center space-x-3">
+                                        <span>⚡</span>
+                                        <span>Instant Access</span>
+                                    </div>
+                                    <div class="flex items-center space-x-3">
+                                        <span>🔃</span>
+                                        <span>No Delays or Captcha</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <button 
+                                onclick="window.open('https://app.beamers.si/u/DarksBeam', '_blank')"
+                                class="w-full launch-button text-white font-bold py-3 px-6 rounded-xl transition-all duration-300 ease-in-out"
+                                data-testid="button-premium-launch"
+                                style="background: linear-gradient(135deg, #666, #555);"
+                                onmouseover="this.style.background='linear-gradient(135deg, #777, #666)'; this.style.transform='translateY(-1px)';"
+                                onmouseout="this.style.background='linear-gradient(135deg, #666, #555)'; this.style.transform='translateY(0)';"
+                            >
+                                LAUNCH
+                            </button>
+                        </div>
+
+                        <!-- All Tools Section -->
+                        <div class="space-y-6">
+                            <div class="flex items-center space-x-3 mb-6">
+                                <span class="text-3xl">🛠️</span>
+                                <h1 class="text-3xl font-bold text-primary" data-testid="all-tools-title">ALL TOOLS</h1>
+                            </div>
+
+                            <div class="bg-card border border-border rounded-2xl p-6 feature-card">
+                                <h3 class="text-xl font-bold text-destructive mb-2">MAIN BYPASSER</h3>
+                                <p class="text-muted-foreground mb-4">Primary bypass tool for all your needs</p>
+                                <button 
+                                    onclick="window.open('https://enter-prise-bypass.vercel.app/', '_blank')"
+                                    class="launch-button text-white font-bold py-3 px-6 rounded-xl w-auto transition-all duration-300 ease-in-out"
+                                    data-testid="button-main-bypasser"
+                                    style="background: linear-gradient(135deg, #666, #555);"
+                                    onmouseover="this.style.background='linear-gradient(135deg, #777, #666)'; this.style.transform='translateY(-1px)';"
+                                    onmouseout="this.style.background='linear-gradient(135deg, #666, #555)'; this.style.transform='translateY(0)';"
+                                >
+                                    LAUNCH
+                                </button>
+                            </div>
+
+                            <div class="bg-card border border-border rounded-2xl p-6 feature-card">
+                                <h3 class="text-xl font-bold text-destructive mb-2">WEBHOOK SPAMMER</h3>
+                                <p class="text-muted-foreground mb-4">Automatically Sent Message 0.1 Countdown</p>
+                                <button 
+                                    onclick="window.open('https://sentmessage.vercel.app/', '_blank')"
+                                    class="launch-button text-white font-bold py-3 px-6 rounded-xl w-auto transition-all duration-300 ease-in-out"
+                                    data-testid="button-webhook-spammer"
+                                    style="background: linear-gradient(135deg, #666, #555);"
+                                    onmouseover="this.style.background='linear-gradient(135deg, #777, #666)'; this.style.transform='translateY(-1px)';"
+                                    onmouseout="this.style.background='linear-gradient(135deg, #666, #555)'; this.style.transform='translateY(0)';"
+                                >
+                                    LAUNCH
+                                </button>
+                            </div>
+
+                            <div class="bg-card border border-border rounded-2xl p-6 feature-card">
+                                <h3 class="text-xl font-bold text-destructive mb-2">HIDER LINK</h3>
+                                <p class="text-muted-foreground mb-4">Hide and protect your links</p>
+                                <button 
+                                    onclick="window.open('https://variares-hyperlink-9jmo2y.vercel.app/', '_blank')"
+                                    class="launch-button text-white font-bold py-3 px-6 rounded-xl w-auto transition-all duration-300 ease-in-out"
+                                    data-testid="button-hider-link"
+                                    style="background: linear-gradient(135deg, #666, #555);"
+                                    onmouseover="this.style.background='linear-gradient(135deg, #777, #666)'; this.style.transform='translateY(-1px)';"
+                                    onmouseout="this.style.background='linear-gradient(135deg, #666, #555)'; this.style.transform='translateY(0)';"
+                                >
+                                    LAUNCH
+                                </button>
+                            </div>
+
+                            <div class="bg-card border border-border rounded-2xl p-6 feature-card">
+                                <h3 class="text-xl font-bold text-destructive mb-2">AUTO MESSAGE</h3>
+                                <p class="text-muted-foreground mb-4">Automated messaging system</p>
+                                <button 
+                                    onclick="window.open('https://discord-auto-message-chat.vercel.app/', '_blank')"
+                                    class="launch-button text-white font-bold py-3 px-6 rounded-xl w-auto transition-all duration-300 ease-in-out"
+                                    data-testid="button-auto-message"
+                                    style="background: linear-gradient(135deg, #666, #555);"
+                                    onmouseover="this.style.background='linear-gradient(135deg, #777, #666)'; this.style.transform='translateY(-1px)';"
+                                    onmouseout="this.style.background='linear-gradient(135deg, #666, #555)'; this.style.transform='translateY(0)';"
+                                >
+                                    LAUNCH
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        });
+    </script>
+</body>
+</html>
